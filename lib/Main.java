@@ -17,7 +17,7 @@ public class Main {
     }
 
     private static void printMenu() {
-        System.out.println("\nWelcome to Library Management System");
+        System.out.println("Welcome to Library Management System - Branch 1 and Branch 2");
         System.out.println("1. Add Book Details");
         System.out.println("2. View All Books");
         System.out.println("3. Search Book");
